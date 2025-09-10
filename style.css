@@ -449,6 +449,16 @@ section {
   color: var(--primary-color);
   font-weight: 700;
 }
+#committee a {
+  color: inherit;        
+  font-weight: normal;   
+  text-decoration: none; 
+}
+
+#committee a:hover {
+  color: var(--accent-color); 
+  text-decoration: underline;
+}
 
 /* Remove special styling for names - keep them simple */
 
